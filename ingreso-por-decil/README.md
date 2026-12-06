@@ -11,10 +11,10 @@ Data analysis on average total current income by deciles, structured for easy co
 ## Project Captures
 
 ### 1. Original Table
-![Original Table](desordenado-decil-PM.jpeg)
+![Original Table](../desordenado-decil-PM.jpeg)
 
 ### 2. Clean Dataset
-![Clean Dataset](ordenado-decil-PM.jpeg)
+![Clean Dataset](../ordenado-decil-PM.jpeg)
 
 ### 3. Looker Studio Dashboard
-![Looker Studio Dashboard](dashbord-decil-PM.jpeg)
+![Looker Studio Dashboard](../dashboard-decil-PM.jpeg)
