@@ -17,4 +17,4 @@ Data analysis on average total current income by deciles, structured for easy co
 ![Clean Dataset](../ordenado-decil-PM.jpeg)
 
 ### 3. Looker Studio Dashboard
-![Looker Studio Dashboard](../dashboard-decil-PM.jpeg)
+![Looker Studio Dashboard](../dashbord-decil-PM.jpeg)
