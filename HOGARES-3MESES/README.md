@@ -17,4 +17,4 @@ Data analysis on households over the last three months, structured for easy cons
 ![Clean Dataset](../ordenados-3meses-PM.jpeg)
 
 ### 3. Looker Studio Dashboard
-![Looker Studio Dashboard](../dashboard-3meses-PM.jpeg)
+![Looker Studio Dashboard](../dashbord-3meses-PM.jpeg)
