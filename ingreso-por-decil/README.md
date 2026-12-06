@@ -11,7 +11,7 @@ Data analysis on average total current income by deciles, structured for easy co
 ## Project Captures
 
 ### 1. Original Table
-![Original Table](desordenados-decil-PM.jpeg)
+![Original Table](desordenado-decil-PM.jpeg)
 
 ### 2. Clean Dataset
 ![Clean Dataset](ordenado-decil-PM.jpeg)
