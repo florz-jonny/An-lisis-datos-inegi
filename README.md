@@ -27,4 +27,4 @@ Reorganization of an original tabulated sheet (`Hoja 1`) into a normalized flat 
 ![Normalized table in Google Sheets ready for Looker Studio](datos-ordenados-PM.jpeg)
 
 ### 3. Looker Studio Dashboard
-![Dashboard of percentage distribution and average hours](dashboard-en-graficas-PM.jpeg)
+![Dashboard of percentage distribution and average hours](dashboard-en graficas-PM.jpeg)
